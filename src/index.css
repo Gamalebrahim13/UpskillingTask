@@ -1,0 +1,16 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+ background-color: brown;
+ 
+}
+
+.clip-path-desktop {
+  clip-path: polygon(55% 0, 100% 0, 100% 100%, 45% 100%);
+}
+
+.clip-path-mobile {
+  clip-path: polygon(0 0, 100% 0, 100% 35%, 0 60%);
+}
